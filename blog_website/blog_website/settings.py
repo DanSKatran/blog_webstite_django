@@ -12,12 +12,12 @@ ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
     'kapustino.space',
-    '31.31.196.85',
+    '194.156.118.51',
 ]
 
 INTERNAL_IPS = [
     '127.0.0.1',
-    '31.31.196.85',
+    '194.156.118.51',
 ]
 
 # Application definition

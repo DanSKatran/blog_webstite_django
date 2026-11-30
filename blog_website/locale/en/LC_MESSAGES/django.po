@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-02-21 00:19+0300\n"
+"POT-Creation-Date: 2026-11-30 13:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,28 +18,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: .\templates\blog\about_page.html:6 .\templates\includes\header.html:38
+#: templates/blog/about_page.html:6 templates/includes/header.html:38
 msgid "Остров Нега"
 msgstr "Island Nega"
 
-#: .\templates\blog\about_page.html:8
+#: templates/blog/about_page.html:8
 msgid "Остров Нега был открыт 23 июля 2022 года группой художников."
 msgstr "Island Nega was discovered on July 23, 2022 by a group of artists."
 
-#: .\templates\blog\about_page.html:11
+#: templates/blog/about_page.html:11
 msgid ""
 "Остров Нега является составной частью Капустинского центра современного "
 "искусства, экспериментальным, художественным пространством и заповедником "
 "под открытым небом. Здесь проводятся выставки, театральные представления, "
 "съёмки фильмов, концерты и другие мероприятия культуры и искусства."
 msgstr ""
-"Negah Island is an integral part of the Kapustin Center for Contemporary Art, "
-"an experimental and artistic space, as well as an open-air reserve. Here, exhibitions, "
-"theatrical performances, film shoots, concerts, and other cultural and artistic events take place."
+"Negah Island is an integral part of the Kapustin Center for Contemporary "
+"Art, an experimental and artistic space, as well as an open-air reserve. "
+"Here, exhibitions, theatrical performances, film shoots, concerts, and other "
+"cultural and artistic events take place."
 
-
-
-#: .\templates\blog\about_page.html:14
+#: templates/blog/about_page.html:14
 msgid ""
 "Попадая на остров Нега во время мероприятия вы можете присоединиться к "
 "зрителям или участникам, по возможности, не нарушая правил приличия и "
@@ -50,29 +49,30 @@ msgid ""
 "художественным объектам острова с почтением. Не разжигайте костёр без особой "
 "необходимости. Если же это случилось не забудьте затушить его водой."
 msgstr ""
-"When visiting Negah Island during an event, you can join the audience or participants, "
-"if possible, without violating the rules of decency and respect. If you visit Negah Island "
-"when there is no event, please treat the island's nature with respect. If you use items left "
-"by artists, you cannot take them with you and must leave them in clean and working condition. "
-"Treat the household and artistic objects of the island with respect. Do not light a fire unless "
-"absolutely necessary. If it happens, do not forget to extinguish it with water."
+"When visiting Negah Island during an event, you can join the audience or "
+"participants, if possible, without violating the rules of decency and "
+"respect. If you visit Negah Island when there is no event, please treat the "
+"island's nature with respect. If you use items left by artists, you cannot "
+"take them with you and must leave them in clean and working condition. Treat "
+"the household and artistic objects of the island with respect. Do not light "
+"a fire unless absolutely necessary. If it happens, do not forget to "
+"extinguish it with water."
 
-
-#: .\templates\blog\about_page.html:17
+#: templates/blog/about_page.html:17
 msgid ""
 "Проследите чтобы после вашего посещения на острове не оставался мусор. Мы "
 "верим в то, что большинство людей на Планете разделяют наши взгляды и готовы "
 "к разумному и гармоничному существованию."
 msgstr ""
-"Make sure that after your visit to the island, there is no litter left behind. We "
-"believe that the majority of people on the planet share our views and are ready "
-"for a reasonable and harmonious coexistence."
+"Make sure that after your visit to the island, there is no litter left "
+"behind. We believe that the majority of people on the planet share our views "
+"and are ready for a reasonable and harmonious coexistence."
 
-#: .\templates\blog\contacts_page.html:8 .\templates\includes\header.html:42
+#: templates/blog/contacts_page.html:8 templates/includes/header.html:42
 msgid "Контакты"
 msgstr "Contacts"
 
-#: .\templates\blog\contacts_page.html:10
+#: templates/blog/contacts_page.html:10
 msgid ""
 "Если у вас есть вопросы, предложения или просто хочется связаться с нами, вы "
 "можете использовать следующие контактные данные:"
@@ -80,19 +80,19 @@ msgstr ""
 "If you have questions, suggestions, or simply want to get in touch with us, "
 "you can use the following contact information:"
 
-#: .\templates\blog\contacts_page.html:13
+#: templates/blog/contacts_page.html:13
 msgid "Телеграм: "
 msgstr "Telegram: "
 
-#: .\templates\blog\contacts_page.html:13
+#: templates/blog/contacts_page.html:13
 msgid "https://t.me/Sergei_Katran"
 msgstr "https://t.me/Sergei_Katran"
 
-#: .\templates\blog\home_page.html:12
+#: templates/blog/home_page.html:12 templates/includes/footer.html:6
 msgid "Капустинский центр современного искусства"
 msgstr "Kapustino Center of Contemporary Art"
 
-#: .\templates\blog\home_page.html:21
+#: templates/blog/home_page.html:21
 msgid ""
 "Капустинский центр современного искусства - самоорганизация художников, "
 "разделяющих любовь к современному искусству."
@@ -100,7 +100,7 @@ msgstr ""
 "Kapustin Center for Contemporary Art is a self-organization of artists who "
 "share a love for contemporary art."
 
-#: .\templates\blog\home_page.html:22
+#: templates/blog/home_page.html:22
 msgid ""
 "Мы верим в идею совместной и органичной деятельности основанной на "
 "равноправии и общем деле создания культурной среды."
@@ -108,16 +108,15 @@ msgstr ""
 "We believe in the idea of collaborative and organic activities based on "
 "equality and the common task of creating a cultural environment."
 
-
-#: .\templates\blog\home_page.html:23
+#: templates/blog/home_page.html:23
 msgid ""
 "Наше сообщество ценит независимость и непринужденное взаимодействие. Мы "
 "уделяем внимание разнообразию идей и творческому диалогу."
 msgstr ""
-"Our community values independence and informal interaction. We pay attention to "
-"the diversity of ideas and creative dialogue."
+"Our community values independence and informal interaction. We pay attention "
+"to the diversity of ideas and creative dialogue."
 
-#: .\templates\blog\home_page.html:24
+#: templates/blog/home_page.html:24
 msgid ""
 "Нам близки идеи сохранения окружающей среды и существования человека в мире "
 "гармонии и любви."
@@ -125,7 +124,7 @@ msgstr ""
 "Ideas of preserving the environment and the existence of humanity in a world "
 "of harmony and love resonate with us."
 
-#: .\templates\blog\home_page.html:25
+#: templates/blog/home_page.html:25
 msgid ""
 "Если вас привлекает идея творчества и хотите поделиться своим видением, не "
 "стесняйтесь связаться с нами."
@@ -133,18 +132,17 @@ msgstr ""
 "If you are drawn to the idea of creativity and wish to share your vision, "
 "feel free to get in touch with us."
 
-#: .\templates\blog\post_list.html:10 .\templates\includes\header.html:34
+#: templates/blog/post_list.html:10 templates/includes/header.html:34
 msgid "Галерея"
 msgstr "Gallery"
 
-#: .\templates\blog\post_list.html:25
+#: templates/blog/post_list.html:25
 msgid "Подробно"
 msgstr "Open"
 
-#: .\templates\includes\footer.html:6
-msgid "2025 Капустинский центр современного искусства"
-msgstr "Kapustino Center of Contemporary Art"
-
-#: .\templates\includes\header.html:30
+#: templates/includes/header.html:30
 msgid "Главная"
 msgstr "Main"
+
+msgid "Капустинский центр современного искусства"
+msgstr "Kapustino Center of Contemporary Art"
